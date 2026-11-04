@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools"]
+requires = ["setuptools", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -37,6 +37,9 @@ version = {attr = "procstar.__version__"}
 [tool.setuptools.package-data]
 # Include localhost cert used for int tests.
 "procstar.testing" = ["*.crt", "*.key"]
+
+[tool.setuptools.data-files]
+"bin" = ["target/centos7/release/procstar"]
 
 [tool.pytest.ini_options]
 testpaths = "test/"
