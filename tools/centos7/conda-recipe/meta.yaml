@@ -22,7 +22,6 @@ requirements:
     - python
   run:
     - msgpack-python >=1
-    - orjson >=3
     - python
     - requests
     - websockets >=10
