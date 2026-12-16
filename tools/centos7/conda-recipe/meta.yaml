@@ -1,6 +1,6 @@
 # This recipe presupposes Rust and assumes RUSTUP_HOME is set accordingly.
 
-{% set version = "1.2.0" %}
+{% set version = "1.2.1" %}
 
 about:
   home: https://github.com/apsis-scheduler/procstar
